@@ -268,9 +268,3 @@ The project also demonstrated the ability to automate repeated high-interaction 
 | Data engineering | Python, Regex, CSV, pathlib, structured event classification |
 | Cybersecurity | Deception technology, attacker behavior analysis, anti-forensics, evidence preservation |
 | Research | Randomized treatments, controlled comparisons, data quality assessment |
-
-## References
-
-- Yuill et al. (2004). [Honeyfiles: Deceptive files for intrusion detection](https://ieeexplore.ieee.org/document/1437806).
-- Barron & Nikiforakis (2017). [Picky attackers: Quantifying the role of system properties on intruder behavior](https://doi.org/10.1145/3134600.3134614).
-- Timmer et al. (2024). [Honeyfile camouflage: Hiding fake files in plain sight](https://doi.org/10.1145/3660354.3660355).
