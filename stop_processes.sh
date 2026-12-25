@@ -8,4 +8,4 @@ lxc delete credential --force
 screen -S credential_mitm -X quit
 screen -S business-data_mitm -X quit
 screen -S cont_mitm -X quit
-screen -S credential_mitm -X quiz
+screen -S credential_mitm -X quit
